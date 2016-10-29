@@ -5,4 +5,5 @@ http://www-nlp.stanford.edu/IR-book/
 
 2. Paper reading
 > lecture1.4: http://sifaka.cs.uiuc.edu/czhai/pub/tois-diag.pdf
-> lecture1.4: http://sifaka.cs.uiuc.edu/czhai/pub/slmir-now.pdf
+>
+> lecture1.4: http://sifaka.cs.uiuc.edu/czhai/pub/slmir-now.pdf 
